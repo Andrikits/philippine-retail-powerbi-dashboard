@@ -6,19 +6,19 @@ Dashboard Preview
 
 Executive Dashboard
 
-![Executive Dashboard](Screenshots/Page 1.png)
+Executive Dashboard(Screenshots/Page 1.png)
 
 Sales Performance Analysis
 
-[Sales Performance](Screenshots/Page 2.png)
+Sales Performance(Screenshots/Page 2.png)
 
 Product & Profitability Analysis
 
-[Product Analysis](Screenshots/Page 3.png)
+Product Analysis(Screenshots/Page 3.png)
 
 Customer & Regional Analysis
 
-[Customer & Regional Analysis](Screenshots/Page 4.png)
+Customer & Regional Analysis(Screenshots/Page 4.png)
 
 Project Objectives
 
