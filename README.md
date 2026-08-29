@@ -33,7 +33,7 @@ Project Objectives
 Dashboard Pages
 
 1. Executive Dashboard
-Provides a high-level overview of sales, profit, orders, units sold, AOV, and overall business performance.
+Provides a high-level overview of sales, profit, orders, profit margin, and overall business performance.
 
 2. Sales Performance Analysis
 Analyzes monthly sales trends, year-over-year growth, branch performance, payment methods, and sales channels.
