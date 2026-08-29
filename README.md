@@ -6,7 +6,7 @@ Dashboard Preview
 
 Executive Dashboard
 
-[Executive Dashboard](Screenshots/Page 1.png)
+![Executive Dashboard](Screenshots/Page 1.png)
 
 Sales Performance Analysis
 
